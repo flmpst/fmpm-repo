@@ -1,0 +1,4 @@
+/fmpm-repo
+/build/
+*.asc
+*.test
