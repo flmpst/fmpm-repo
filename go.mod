@@ -1,4 +1,4 @@
-module codeberg.org/flmp/fmpm-repo
+module github.com/flmpst/fmpm-repo
 
 go 1.19
 

@@ -8,8 +8,8 @@ import (
 	"testing"
 	"time"
 
-	"codeberg.org/flmp/fmpm-repo/internal/flp"
-	"codeberg.org/flmp/fmpm-repo/internal/pgp"
+	"github.com/flmpst/fmpm-repo/internal/flp"
+	"github.com/flmpst/fmpm-repo/internal/pgp"
 	"github.com/klauspost/compress/zstd"
 	"github.com/ulikunitz/xz"
 )

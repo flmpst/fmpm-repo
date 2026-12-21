@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"os"
 
-	"codeberg.org/flmp/fmpm-repo/internal/pgp"
-	"codeberg.org/flmp/fmpm-repo/internal/repo"
+	"github.com/flmpst/fmpm-repo/internal/pgp"
+	"github.com/flmpst/fmpm-repo/internal/repo"
 )
 
 const version = "2.0.0"
